@@ -1,0 +1,9 @@
+# 统一行尾：文本自动识别；脚本按平台固定，避免换行符污染
+* text=auto
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Keil 工程文件按文本处理
+*.uvprojx text
+*.uvoptx text
