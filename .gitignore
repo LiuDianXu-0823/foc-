@@ -1,0 +1,67 @@
+# ---- Keil MDK / ARM 编译产物 ----
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.hex
+*.bin
+*.lib
+*.lnp
+*.dep
+*.iex
+*.sct
+*.map
+*.lst
+*.build_log.htm
+*.htm
+*.i
+*.o.d
+*.uvguix.*
+*.uvoptx.bak
+*.scvd
+JLinkLog.txt
+JLinkSettings.ini
+EventRecorderStub.scvd
+
+# Keil 输出目录
+Objects/
+Listings/
+DebugConfig/
+RTE/
+Output/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+
+# ---- 通用编译产物 ----
+build/
+dist/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.out
+*.dmp
+
+# ---- IDE / 编辑器 ----
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 烧录/调试 ----
+*.log
+*.trace
+*.s19
+*.srec
+*.dfu
+
+# ---- 依赖与临时文件 ----
+node_modules/
+__pycache__/
+*.pyc
+*.tmp
