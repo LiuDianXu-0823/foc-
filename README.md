@@ -20,6 +20,16 @@ FOC（Field-Oriented Control，磁场定向控制）无刷直流电机（BLDC/PM
 5. **无感控制**：滑模观测器（SMO）、磁链观测器、高频注入
 6. **调试经验**：上电时序、死区补偿、过流保护、参数辨识
 
+## 日常提交
+
+改完代码后提交推送，不用手打命令：
+
+- **双击 `commit.bat`**：自动 add + commit + push，提交信息默认 `chore: update 日期 时间`
+- **想写自定义信息**：命令行执行 `commit.bat "feat: 加入 SVPWM 生成函数"`
+- **Git Bash**：`./commit.sh "feat: ..."`，不带参数会提示你现场输入
+
+两个脚本都已做幂等处理：没有改动时自动跳过提交，远程有新提交时会提示先 `pull --rebase`。
+
 ## 环境
 
 - 开发工具：Keil MDK-ARM
