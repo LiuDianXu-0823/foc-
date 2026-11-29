@@ -1,0 +1,14 @@
+1.新增文件到git仓库
+cd "/c/Users/ldx/Desktop/FOC电机控制"
+
+git status
+
+git add -A
+
+git status
+
+git commit -m "feat: 加入 xxx 工程"
+
+git push
+
+
