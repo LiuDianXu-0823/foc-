@@ -50,5 +50,5 @@ if errorlevel 1 (
 
 echo.
 echo [OK] Done.
-timeout /t 3 >nul
+ping -n 4 127.0.0.1 >nul
 exit /b 0
