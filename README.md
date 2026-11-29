@@ -7,6 +7,7 @@ FOC（Field-Oriented Control，磁场定向控制）无刷直流电机（BLDC/PM
 ```
 .
 ├── docs/           学习笔记、原理推导、调试记录
+│   └── git入门.md   Git 速查笔记（区域模型、撤销操作、踩坑记录）
 ├── firmware/       电机控制固件工程（Keil / STM32 等）
 └── README.md
 ```
