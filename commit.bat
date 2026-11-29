@@ -28,7 +28,13 @@ git --no-pager diff --cached --stat
 echo.
 
 set "MSG=%~1"
-if "%MSG%"=="" set "MSG=chore: update %DATE% %TIME%"
+if not "%MSG%"=="" goto haveMsg
+for /f "tokens=1 delims= " %%a in ("%DATE%") do set "D=%%a"
+if "%D%"=="" set "D=%DATE:~0,10%"
+set "T=%TIME:~0,5%"
+set "T=%T: =0%"
+set "MSG=chore: update %D% %T%"
+:haveMsg
 
 git commit -m "%MSG%"
 if errorlevel 1 (
