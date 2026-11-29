@@ -44,7 +44,7 @@ fi
 
 # ---------- 推送 ----------
 upstream="$(git rev-parse --abbrev-ref --symbolic-full-name '@{upstream}' 2>/dev/null || true)"
-errfile="$(mktemp 2>/dev/null || echo /tmp/foc_push.$$)"
+errfile="/tmp/foc_push_$$.err"
 
 if [ -z "$upstream" ]; then
   say "首次推送，建立上游追踪…"
